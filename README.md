@@ -3,39 +3,32 @@
 <p align="center"><strong>Router Harness · Harness RSI (Recursive Self-Improvement)</strong><br />Building products that are fun and useful.</p>
 
 <p align="center">
-  <a href="https://ia.cas.cn/"><img src="assets/brands/casia-banner.png" alt="Institute of Automation, Chinese Academy of Sciences" height="46" /></a>&nbsp;&nbsp;
-  <a href="https://ir.baidu.com/"><img src="assets/brands/baidu.svg" alt="BaiDu" height="42" /></a>&nbsp;&nbsp;
-  <a href="https://www.lenovo.com/"><img src="assets/brands/lenovo.svg" alt="Lenovo" height="42" /></a>&nbsp;&nbsp;
-  <strong><big><big>?</big></big></strong>
+  <a href="https://ia.cas.cn/"><img src="assets/brands/casia-banner.png" alt="Institute of Automation, Chinese Academy of Sciences" height="44" align="center" /></a>&nbsp;&nbsp;
+  <a href="https://ir.baidu.com/"><img src="assets/brands/baidu.svg" alt="Baidu" height="40" align="center" /></a>&nbsp;&nbsp;
+  <a href="https://www.lenovo.com/"><img src="assets/brands/lenovo.svg" alt="Lenovo" height="40" align="center" /></a>&nbsp;&nbsp;
+  <img src="assets/brands/ai-dragon-rsi.svg" alt="AI四小龙 · RSI Algorithm" height="40" align="center" />
 </p>
 
-<p align="center"><strong>BaiDu Senior R&amp;D → Lenovo Agent Architect → ?</strong></p>
+<p align="center"><strong>Baidu Senior R&amp;D → Lenovo Agent Architect → RSI Algorithm @ AI四小龙</strong></p>
 
 <p align="center">
-  <a href="https://github.com/adongwanai?tab=repositories"><img alt="GitHub Stars" src="https://img.shields.io/github/stars/adongwanai?style=social&amp;label=Stars" /></a>
-  <a href="https://github.com/adongwanai?tab=followers"><img alt="GitHub Followers" src="https://img.shields.io/github/followers/adongwanai?style=social&amp;label=Followers" /></a>
-  <img alt="First-author papers" src="https://img.shields.io/badge/papers-EMNLP%20%2F%20AAAI%20first--author-0b4ea2?style=flat-square" />
+  <a href="https://github.com/adongwanai?tab=repositories"><img alt="GitHub Stars" src="https://img.shields.io/github/stars/adongwanai?style=flat-square&amp;logo=github&amp;label=Stars&amp;color=181717" /></a>
+  <a href="https://github.com/adongwanai?tab=followers"><img alt="GitHub Followers" src="https://img.shields.io/github/followers/adongwanai?style=flat-square&amp;logo=github&amp;label=Followers&amp;color=181717" /></a>
+  <img alt="First-author papers" src="https://img.shields.io/badge/Papers-EMNLP%20%2F%20AAAI%20first--author-0b4ea2?style=flat-square" />
+  <img alt="Technical audience" src="https://img.shields.io/badge/Community-1M%2B%20Audience-0f766e?style=flat-square" />
 </p>
 
 <p>
-AI master's graduate from the <strong>University of Chinese Academy of Sciences · Institute of Automation</strong>; former <strong>BaiDu Senior R&amp;D Engineer</strong>, now <strong>Lenovo Agent Architect / AI Native Innovation Lead</strong>.
+AI master's graduate from the <strong>University of Chinese Academy of Sciences · Institute of Automation (CASIA)</strong>. Currently working on <strong>RSI (Recursive Self-Improvement) Algorithms</strong> at one of China's <strong>AI Four Little Dragons (AI四小龙)</strong>; formerly <strong>Agent Architect &amp; AI Native Innovation Lead at Lenovo</strong> and <strong>Senior R&amp;D Engineer at Baidu</strong>.
 </p>
 
 <p>
-My research focuses on <strong>Router Harness</strong> and <strong>Harness RSI (Recursive Self-Improvement)</strong>: how agents route computation across models and execution environments, and how their harness can improve through execution feedback and evaluation.
+My research focuses on <strong>Router Harness</strong> and <strong>Harness RSI (Recursive Self-Improvement)</strong>: how agents route computation across models and execution environments, and how their harness evolves through execution traces and feedback.
 </p>
 
-<p>
-Created <a href="https://github.com/adongwanai/AgentGuide">AgentGuide</a> <a href="https://github.com/adongwanai/AgentGuide/stargazers"><img alt="AgentGuide GitHub stars" src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Frepos%2Fadongwanai%2FAgentGuide&amp;query=%24.stargazers_count&amp;label=GitHub%20stars&amp;style=flat-square&amp;color=181717&amp;cacheSeconds=300" /></a>; first-author research targeting <strong>EMNLP / AAAI</strong>; led an <strong>8-person</strong> Agent engineering team; and drove Agent capabilities into Lenovo's desktop product line.
-</p>
-
-<p>
-Built a <strong>1M+ technical audience</strong> across Douyin, WeChat and Xiaohongshu, delivered Agent talks to <strong>300+ Lenovo colleagues</strong>, and received the <strong>Lenovo China AI Pioneer Award</strong> and an Outstanding performance rating.
-</p>
-
-<p>
-Currently holding <strong>Agent Algorithm Expert</strong> opportunities from all three BAT companies.
-</p>
+- **Open Source & Research** — Created [AgentGuide](https://github.com/adongwanai/AgentGuide) [![AgentGuide GitHub stars](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Frepos%2Fadongwanai%2FAgentGuide&query=%24.stargazers_count&label=GitHub%20stars&style=flat-square&color=181717&cacheSeconds=300)](https://github.com/adongwanai/AgentGuide/stargazers) and [follow-rsi](https://github.com/adongwanai/follow-rsi); first-author research targeting **EMNLP / AAAI**.
+- **Engineering Leadership** — Previously led an **8-person** Agent engineering team at Lenovo, driving Agent capabilities into desktop product lines (**Lenovo China AI Pioneer Award** & **Outstanding** rating).
+- **Community Impact** — Built a **1M+ technical audience** across Douyin, WeChat and Xiaohongshu, and delivered Agent engineering talks to **300+ colleagues** and developer summits.
 
 <p align="center">
   <a href="https://adongwanai.github.io/" title="Personal homepage"><img src="assets/brands/homepage.svg" alt="Personal homepage" width="36" height="36" /></a>&nbsp;
@@ -49,25 +42,19 @@ Currently holding <strong>Agent Algorithm Expert</strong> opportunities from all
 <details>
 <summary><strong>中文介绍 / Chinese bio</strong></summary>
 
+<br />
+
 <p>
-<strong>中国科学院大学（中科院自动化所）人工智能硕士</strong>，曾任 <strong>BaiDu 高级研发工程师</strong>，现任 <strong>Lenovo Agent 架构师 / AI Native 创新组负责人</strong>。
+<strong>中国科学院大学（中科院自动化所）人工智能硕士</strong>，目前在 <strong>AI 四小龙</strong>之一从事 <strong>RSI（递归自我改进）算法</strong>研发；曾任 <strong>联想（Lenovo）Agent 架构师 / AI Native 创新组负责人</strong>、<strong>百度（Baidu）高级研发工程师</strong>。
 </p>
 
 <p>
-主要研究 <strong>Router Harness</strong> 与 <strong>Harness 的递归自我改进（RSI）</strong>：面向长程 Agent 任务，研究模型选择、端云协同与执行状态管理，在质量、成本和时延约束下进行逐步路由；利用执行轨迹和评测反馈，探索 Harness 的编排逻辑、工具、记忆与 Skills 如何持续改进，并通过独立任务和可复现实验验证改进是否有效。
+主要研究方向为 <strong>Router Harness</strong> 与 <strong>Harness RSI（Recursive Self-Improvement）</strong>：面向长程 Agent 任务探索模型选择、端云协同与执行状态管理，在质量、成本和时延约束下进行逐步路由；利用执行轨迹与反馈驱动编排、工具、记忆与 Skills 的持续自进化。
 </p>
 
-<p>
-发起并主导 <a href="https://github.com/adongwanai/AgentGuide">AgentGuide</a> <a href="https://github.com/adongwanai/AgentGuide/stargazers"><img alt="AgentGuide GitHub stars" src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Frepos%2Fadongwanai%2FAgentGuide&amp;query=%24.stargazers_count&amp;label=GitHub%20stars&amp;style=flat-square&amp;color=181717&amp;cacheSeconds=300" /></a>；开展 <strong>EMNLP / AAAI 一作研究</strong>，带领 <strong>8 人 Agent 研发团队</strong>，推动 Agent 能力落地联想桌面产品线。
-</p>
-
-<p>
-持续在抖音、微信公众号和小红书分享技术实践，技术受众达 <strong>100 万+</strong>；面向 <strong>300+ 位联想同事</strong>开展 Agent 技术分享，获得 <strong>联想中国 AI 先锋奖</strong>与 <strong>Outstanding 绩效</strong>。
-</p>
-
-<p>
-目前已获得 <strong>BAT 三家的 Agent 算法技术专家机会</strong>。
-</p>
+- **开源与学术**：发起并主导 [AgentGuide](https://github.com/adongwanai/AgentGuide) [![AgentGuide GitHub stars](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Frepos%2Fadongwanai%2FAgentGuide&query=%24.stargazers_count&label=GitHub%20stars&style=flat-square&color=181717&cacheSeconds=300)](https://github.com/adongwanai/AgentGuide/stargazers) 与 [follow-rsi](https://github.com/adongwanai/follow-rsi)；开展 **EMNLP / AAAI 一作**研究。
+- **工程落地**：曾带领 **8 人 Agent 研发团队**推动 Agent 能力落地联想桌面产品线，获评 **联想中国 AI 先锋奖**与 **Outstanding 绩效**。
+- **技术社区**：持续在抖音、微信公众号和小红书分享技术实践，技术受众达 **100 万+**；面向 **300+ 位同事**及多场技术峰会开展 Agent 专题分享。
 
 </details>
 
@@ -77,8 +64,6 @@ Currently holding <strong>Agent Algorithm Expert</strong> opportunities from all
 
 - **Router Harness** — adaptive model selection and edge / cloud routing within the agent execution loop. I study how routing decisions interact with task state, context, tools and recovery over long horizons, balancing task quality, inference cost, latency and privacy.
 - **Harness RSI · Recursive Self-Improvement** — using execution traces, failure analysis and evaluator feedback to improve the harness itself: orchestration, prompts, tools, memory, reusable skills and routing policies. I explore propose–test–select loops with fixed base models, versioned changes and rollback, measuring whether improvements transfer to unseen tasks.
-
-**Evaluation approach.** Inspired by [MLE-bench](https://github.com/openai/mle-bench)'s evaluation of agents on machine learning engineering tasks, I prioritize task outcomes under explicit time and compute budgets, held-out evaluation, repeated runs, component ablations and reproducible traces. The aim is to measure whether routing and harness changes lead to reliable gains in quality and efficiency.
 
 ## Selected Open Source
 
@@ -95,11 +80,31 @@ An end-to-end guide from Agent algorithms to runnable systems: Runtime, Agentic 
 </td>
 <td width="50%" valign="top">
 
+### [follow-rsi](https://github.com/adongwanai/follow-rsi)
+
+[![follow-rsi GitHub stars](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Frepos%2Fadongwanai%2Ffollow-rsi&query=%24.stargazers_count&label=GitHub%20stars&style=flat-square&color=181717&cacheSeconds=300)](https://github.com/adongwanai/follow-rsi/stargazers)
+
+Human-reviewed progress in Recursive Self-Improvement (RSI), paired with a structured Harness evolution evidence base.
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
 ### [learn-workbuddy](https://github.com/adongwanai/learn-workbuddy)
 
 [![learn-workbuddy GitHub stars](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Frepos%2Fadongwanai%2Flearn-workbuddy&query=%24.stargazers_count&label=GitHub%20stars&style=flat-square&color=181717&cacheSeconds=300)](https://github.com/adongwanai/learn-workbuddy/stargazers)
 
 An implementation-first desktop Agent Harness covering Agent Loop, Tool, Memory, Context, Sidecar and sandbox auditing.
+
+</td>
+<td width="50%" valign="top">
+
+### [LLM-Resume-Template](https://github.com/adongwanai/LLM-Resume-Template)
+
+[![LLM-Resume-Template GitHub stars](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Frepos%2Fadongwanai%2FLLM-Resume-Template&query=%24.stargazers_count&label=GitHub%20stars&style=flat-square&color=181717&cacheSeconds=300)](https://github.com/adongwanai/LLM-Resume-Template/stargazers)
+
+A clean, production-ready LaTeX resume template tailored for LLM, Agent, and algorithm engineers.
 
 </td>
 </tr>

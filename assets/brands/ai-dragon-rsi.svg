@@ -1,0 +1,9 @@
+<svg role="img" viewBox="0 0 160 44" xmlns="http://www.w3.org/2000/svg">
+  <title>AI四小龙 · RSI Algorithm</title>
+  <rect x="0.75" y="0.75" width="158.5" height="42.5" rx="6" fill="#0F172A" stroke="#1E3A8A" stroke-width="1.5"/>
+  <path d="M15.5 19.5A6.5 6.5 0 0 1 27.1 18M28 14.5V18.5H24" fill="none" stroke="#38BDF8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M27.5 24.5A6.5 6.5 0 0 1 15.9 26M15 29.5V25.5H19" fill="none" stroke="#60A5FA" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <line x1="39" y1="10" x2="39" y2="34" stroke="#334155" stroke-width="1"/>
+  <text x="49" y="19.5" fill="#F8FAFC" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Microsoft YaHei', 'Segoe UI', sans-serif" font-size="13" font-weight="700" letter-spacing="0.4">AI 四小龙</text>
+  <text x="49" y="33" fill="#93C5FD" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Segoe UI', Roboto, sans-serif" font-size="10" font-weight="600" letter-spacing="0.6">RSI ALGORITHM</text>
+</svg>

@@ -4,6 +4,7 @@ Icons are sourced from [Simple Icons](https://github.com/simple-icons/simple-ico
 
 - [Baidu](https://github.com/simple-icons/simple-icons/blob/develop/icons/baidu.svg): original path, brand-blue fill.
 - [Lenovo](https://github.com/simple-icons/simple-icons/blob/develop/icons/lenovo.svg): original path, brand-red fill, viewBox fitted to the wordmark.
+- `ai-dragon-rsi.svg`: original custom geometric badge created for this repository representing anonymous employment ("AI 四小龙 · RSI Algorithm").
 - [WeChat](https://github.com/simple-icons/simple-icons/blob/develop/icons/wechat.svg): original path, green fill.
 - [TikTok](https://github.com/simple-icons/simple-icons/blob/develop/icons/tiktok.svg): shared musical-note mark for the Douyin link, red fill.
 - [Xiaohongshu](https://github.com/simple-icons/simple-icons/blob/develop/icons/xiaohongshu.svg): original path, red fill.
