@@ -3,10 +3,10 @@
 <p align="center"><strong>Router Harness · Harness RSI (Recursive Self-Improvement)</strong><br />Building products that are fun and useful.</p>
 
 <p align="center">
-  <a href="https://ia.cas.cn/"><img src="assets/brands/casia-banner.png" alt="Institute of Automation, Chinese Academy of Sciences" height="44" align="center" /></a>&nbsp;&nbsp;
-  <a href="https://ir.baidu.com/"><img src="assets/brands/baidu.svg" alt="Baidu" height="40" align="center" /></a>&nbsp;&nbsp;
-  <a href="https://www.lenovo.com/"><img src="assets/brands/lenovo.svg" alt="Lenovo" height="40" align="center" /></a>&nbsp;&nbsp;
-  <img src="assets/brands/ai-dragon-rsi.svg" alt="AI四小龙 · RSI Algorithm" height="40" align="center" />
+  <a href="https://ia.cas.cn/"><img src="assets/brands/casia-banner.png" alt="Institute of Automation, Chinese Academy of Sciences" height="36" align="center" /></a>&nbsp;
+  <a href="https://ir.baidu.com/"><img src="assets/brands/baidu.svg" alt="Baidu" height="34" align="center" /></a>&nbsp;
+  <a href="https://www.lenovo.com/"><img src="assets/brands/lenovo.svg" alt="Lenovo" height="34" align="center" /></a>&nbsp;
+  <img src="assets/brands/ai-dragon-rsi.svg" alt="AI四小龙 · RSI Algorithm" height="34" align="center" />
 </p>
 
 <p align="center"><strong>Baidu Senior R&amp;D → Lenovo Agent Architect → RSI Algorithm @ AI四小龙</strong></p>
