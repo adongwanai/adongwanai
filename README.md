@@ -26,7 +26,7 @@ AI master's graduate from the <strong>University of Chinese Academy of Sciences 
 My research focuses on <strong>Router Harness</strong> and <strong>Harness RSI (Recursive Self-Improvement)</strong>: how agents route computation across models and execution environments, and how their harness evolves through execution traces and feedback.
 </p>
 
-- **Open Source & Research** — Created [AgentGuide](https://github.com/adongwanai/AgentGuide) [![AgentGuide GitHub stars](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Frepos%2Fadongwanai%2FAgentGuide&query=%24.stargazers_count&label=GitHub%20stars&style=flat-square&color=181717&cacheSeconds=300)](https://github.com/adongwanai/AgentGuide/stargazers), [follow-rsi](https://adongwanai.github.io/follow-rsi/), [adong-skills](https://github.com/adongwanai/adong-skills), and daily research/industry ledgers ([Adong AI Daily](https://adongwanai.github.io/adong-ai-daily/) · [HF Daily Papers](https://adongwanai.github.io/hf-daily-papers/)); first-author research targeting **EMNLP / AAAI**.
+- **Open Source & Research** — Created [AgentGuide](https://github.com/adongwanai/AgentGuide) [![AgentGuide GitHub stars](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Frepos%2Fadongwanai%2FAgentGuide&query=%24.stargazers_count&label=GitHub%20stars&style=flat-square&color=181717&cacheSeconds=300)](https://github.com/adongwanai/AgentGuide/stargazers), [adong-media-desk (Adong IP Desk)](https://github.com/adongwanai/adong-media-desk), [follow-rsi](https://adongwanai.github.io/follow-rsi/), [adong-skills](https://github.com/adongwanai/adong-skills), and daily research/industry ledgers ([Adong AI Daily](https://adongwanai.github.io/adong-ai-daily/) · [HF Daily Papers](https://adongwanai.github.io/hf-daily-papers/)); first-author research targeting **EMNLP / AAAI**.
 - **Engineering Leadership** — Previously led an **8-person** Agent engineering team at Lenovo, driving Agent capabilities into desktop product lines (**Lenovo China AI Pioneer Award** & **Outstanding** rating).
 - **Community Impact** — Built a **1M+ technical audience** across Douyin, WeChat and Xiaohongshu, and delivered Agent engineering talks to **300+ colleagues** and developer summits.
 
@@ -52,7 +52,7 @@ My research focuses on <strong>Router Harness</strong> and <strong>Harness RSI (
 主要研究方向为 <strong>Router Harness</strong> 与 <strong>Harness RSI（Recursive Self-Improvement）</strong>：面向长程 Agent 任务探索模型选择、端云协同与执行状态管理，在质量、成本和时延约束下进行逐步路由；利用执行轨迹与反馈驱动编排、工具、记忆与 Skills 的持续自进化。
 </p>
 
-- **开源与学术**：发起并主导 [AgentGuide](https://github.com/adongwanai/AgentGuide) [![AgentGuide GitHub stars](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Frepos%2Fadongwanai%2FAgentGuide&query=%24.stargazers_count&label=GitHub%20stars&style=flat-square&color=181717&cacheSeconds=300)](https://github.com/adongwanai/AgentGuide/stargazers)、[follow-rsi](https://adongwanai.github.io/follow-rsi/)、[adong-skills](https://github.com/adongwanai/adong-skills) 以及双日更情报站（[阿东 AI 日报](https://adongwanai.github.io/adong-ai-daily/) · [HF 每日论文账本](https://adongwanai.github.io/hf-daily-papers/)）；开展 **EMNLP / AAAI 一作**研究。
+- **开源与学术**：发起并主导 [AgentGuide](https://github.com/adongwanai/AgentGuide) [![AgentGuide GitHub stars](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Frepos%2Fadongwanai%2FAgentGuide&query=%24.stargazers_count&label=GitHub%20stars&style=flat-square&color=181717&cacheSeconds=300)](https://github.com/adongwanai/AgentGuide/stargazers)、[阿东 IP 工作台 (adong-media-desk)](https://github.com/adongwanai/adong-media-desk)、[follow-rsi](https://adongwanai.github.io/follow-rsi/)、[adong-skills](https://github.com/adongwanai/adong-skills) 以及双日更情报站（[阿东 AI 日报](https://adongwanai.github.io/adong-ai-daily/) · [HF 每日论文账本](https://adongwanai.github.io/hf-daily-papers/)）；开展 **EMNLP / AAAI 一作**研究。
 - **工程落地**：曾带领 **8 人 Agent 研发团队**推动 Agent 能力落地联想桌面产品线，获评 **联想中国 AI 先锋奖**与 **Outstanding 绩效**。
 - **技术社区**：持续在抖音、微信公众号和小红书分享技术实践，技术受众达 **100 万+**；面向 **300+ 位同事**及多场技术峰会开展 Agent 专题分享。
 
@@ -80,6 +80,17 @@ An end-to-end guide from Agent algorithms to runnable systems: Harness, Context 
 </td>
 <td width="50%" valign="top">
 
+### [adong-media-desk · 阿东 IP 工作台](https://github.com/adongwanai/adong-media-desk)
+
+[![adong-media-desk GitHub stars](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Frepos%2Fadongwanai%2Fadong-media-desk&query=%24.stargazers_count&label=GitHub%20stars&style=flat-square&color=181717&cacheSeconds=300)](https://github.com/adongwanai/adong-media-desk/stargazers) · **[v0.1.0 Release ↗](https://github.com/adongwanai/adong-media-desk/releases/tag/v0.1.0)**
+
+Local-first personal IP &amp; media studio built on DeepSeek Harness: topic radar, native Agent drafting, 30 WeChat/Xiaohongshu card layouts, teleprompter video cut, and 11-platform analytics.
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
 ### [learn-workbuddy](https://github.com/adongwanai/learn-workbuddy)
 
 [![learn-workbuddy GitHub stars](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Frepos%2Fadongwanai%2Flearn-workbuddy&query=%24.stargazers_count&label=GitHub%20stars&style=flat-square&color=181717&cacheSeconds=300)](https://github.com/adongwanai/learn-workbuddy/stargazers)
@@ -87,8 +98,6 @@ An end-to-end guide from Agent algorithms to runnable systems: Harness, Context 
 A 24-chapter implementation-first course building a desktop Agent Harness from scratch: Agent Loop, Tool, Memory, Context, Sidecar and sandbox auditing.
 
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 
 ### [LLM-Resume-Template](https://github.com/adongwanai/LLM-Resume-Template)
@@ -98,6 +107,8 @@ A 24-chapter implementation-first course building a desktop Agent Harness from s
 A clean, production-ready LaTeX resume template tailored for LLM, Agent, and algorithm engineers.
 
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 
 ### [follow-rsi](https://github.com/adongwanai/follow-rsi)
@@ -107,8 +118,6 @@ A clean, production-ready LaTeX resume template tailored for LLM, Agent, and alg
 Human-reviewed progress in Recursive Self-Improvement (RSI), paired with a structured Harness evolution evidence base.
 
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 
 ### [adong-skills](https://github.com/adongwanai/adong-skills)
@@ -118,13 +127,24 @@ Human-reviewed progress in Recursive Self-Improvement (RSI), paired with a struc
 9 self-contained Agent Skills I run daily in Claude Code, Codex and Antigravity — covering AI briefings, paper de-AI auditing, multi-platform writing and Agent career prep.
 
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 
-### Daily AI &amp; Paper Ledgers
+### [adong-ai-daily](https://github.com/adongwanai/adong-ai-daily)
 
-**[Adong AI Daily ↗](https://adongwanai.github.io/adong-ai-daily/)** · **[HF Daily Papers ↗](https://adongwanai.github.io/hf-daily-papers/)**
+**[Live Daily Briefing ↗](https://adongwanai.github.io/adong-ai-daily/)** · **[Atom RSS ↗](https://adongwanai.github.io/adong-ai-daily/feed/atom.xml)**
 
-Zero-build daily intelligence ledgers: 19-source deduplicated AI industry briefings ([adong-ai-daily](https://github.com/adongwanai/adong-ai-daily)) and structured Hugging Face paper digests ([hf-daily-papers](https://github.com/adongwanai/hf-daily-papers)).
+Zero-build daily AI intelligence ledger: 19-source concurrent fetching across X builders, podcasts, GitHub/HN and Chinese tech media with union-find deduplication.
+
+</td>
+<td width="50%" valign="top">
+
+### [hf-daily-papers](https://github.com/adongwanai/hf-daily-papers)
+
+**[Live Paper Ledger ↗](https://adongwanai.github.io/hf-daily-papers/)**
+
+Daily Hugging Face paper digests distilling concrete problem boundaries, method changes and quantitative results with instant cross-month search.
 
 </td>
 </tr>
