@@ -14,7 +14,7 @@
 <p align="center">
   <a href="https://github.com/adongwanai?tab=repositories"><img alt="GitHub Stars" src="https://img.shields.io/github/stars/adongwanai?style=flat-square&amp;logo=github&amp;label=Stars&amp;color=181717" /></a>
   <a href="https://github.com/adongwanai?tab=followers"><img alt="GitHub Followers" src="https://img.shields.io/github/followers/adongwanai?style=flat-square&amp;logo=github&amp;label=Followers&amp;color=181717" /></a>
-  <img alt="First-author papers" src="https://img.shields.io/badge/Papers-EMNLP%20%2F%20AAAI%20first--author-0b4ea2?style=flat-square" />
+  <img alt="ACL first-author" src="https://img.shields.io/badge/Papers-ACL%20first--author-0b4ea2?style=flat-square" />
   <img alt="Technical audience" src="https://img.shields.io/badge/Community-1M%2B%20Audience-0f766e?style=flat-square" />
 </p>
 
@@ -26,7 +26,7 @@ AI master's graduate from the <strong>University of Chinese Academy of Sciences 
 My research focuses on <strong>Router Harness</strong> and <strong>Harness RSI (Recursive Self-Improvement)</strong>: how agents route computation across models and execution environments, and how their harness evolves through execution traces and feedback.
 </p>
 
-- **Open Source & Research** — Created [AgentGuide](https://github.com/adongwanai/AgentGuide) [![AgentGuide GitHub stars](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Frepos%2Fadongwanai%2FAgentGuide&query=%24.stargazers_count&label=GitHub%20stars&style=flat-square&color=181717&cacheSeconds=300)](https://github.com/adongwanai/AgentGuide/stargazers), [adong-media-desk (Adong IP Desk)](https://github.com/adongwanai/adong-media-desk), [follow-rsi](https://adongwanai.github.io/follow-rsi/), [adong-skills](https://github.com/adongwanai/adong-skills), and daily research/industry ledgers ([Adong AI Daily](https://adongwanai.github.io/adong-ai-daily/) · [HF Daily Papers](https://adongwanai.github.io/hf-daily-papers/)); first-author research targeting **EMNLP / AAAI**.
+- **Open Source & Research** — Created [AgentGuide](https://github.com/adongwanai/AgentGuide) [![AgentGuide GitHub stars](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Frepos%2Fadongwanai%2FAgentGuide&query=%24.stargazers_count&label=GitHub%20stars&style=flat-square&color=181717&cacheSeconds=300)](https://github.com/adongwanai/AgentGuide/stargazers), [adong-media-desk (Adong IP Desk)](https://github.com/adongwanai/adong-media-desk), [follow-rsi](https://adongwanai.github.io/follow-rsi/), [adong-skills](https://github.com/adongwanai/adong-skills), and daily research/industry ledgers ([Adong AI Daily](https://adongwanai.github.io/adong-ai-daily/) · [HF Daily Papers](https://adongwanai.github.io/hf-daily-papers/)); **ACL first-author**.
 - **Engineering Leadership** — Previously led an **8-person** Agent engineering team at Lenovo, driving Agent capabilities into desktop product lines (**Lenovo China AI Pioneer Award** & **Outstanding** rating).
 - **Community Impact** — Built a **1M+ technical audience** across Douyin, WeChat and Xiaohongshu, and delivered Agent engineering talks to **300+ colleagues** and developer summits.
 
@@ -52,7 +52,7 @@ My research focuses on <strong>Router Harness</strong> and <strong>Harness RSI (
 主要研究方向为 <strong>Router Harness</strong> 与 <strong>Harness RSI（Recursive Self-Improvement）</strong>：面向长程 Agent 任务探索模型选择、端云协同与执行状态管理，在质量、成本和时延约束下进行逐步路由；利用执行轨迹与反馈驱动编排、工具、记忆与 Skills 的持续自进化。
 </p>
 
-- **开源与学术**：发起并主导 [AgentGuide](https://github.com/adongwanai/AgentGuide) [![AgentGuide GitHub stars](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Frepos%2Fadongwanai%2FAgentGuide&query=%24.stargazers_count&label=GitHub%20stars&style=flat-square&color=181717&cacheSeconds=300)](https://github.com/adongwanai/AgentGuide/stargazers)、[阿东 IP 工作台 (adong-media-desk)](https://github.com/adongwanai/adong-media-desk)、[follow-rsi](https://adongwanai.github.io/follow-rsi/)、[adong-skills](https://github.com/adongwanai/adong-skills) 以及双日更情报站（[阿东 AI 日报](https://adongwanai.github.io/adong-ai-daily/) · [HF 每日论文账本](https://adongwanai.github.io/hf-daily-papers/)）；开展 **EMNLP / AAAI 一作**研究。
+- **开源与学术**：发起并主导 [AgentGuide](https://github.com/adongwanai/AgentGuide) [![AgentGuide GitHub stars](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Frepos%2Fadongwanai%2FAgentGuide&query=%24.stargazers_count&label=GitHub%20stars&style=flat-square&color=181717&cacheSeconds=300)](https://github.com/adongwanai/AgentGuide/stargazers)、[阿东 IP 工作台 (adong-media-desk)](https://github.com/adongwanai/adong-media-desk)、[follow-rsi](https://adongwanai.github.io/follow-rsi/)、[adong-skills](https://github.com/adongwanai/adong-skills) 以及双日更情报站（[阿东 AI 日报](https://adongwanai.github.io/adong-ai-daily/) · [HF 每日论文账本](https://adongwanai.github.io/hf-daily-papers/)）；**ACL 一作**。
 - **工程落地**：曾带领 **8 人 Agent 研发团队**推动 Agent 能力落地联想桌面产品线，获评 **联想中国 AI 先锋奖**与 **Outstanding 绩效**。
 - **技术社区**：持续在抖音、微信公众号和小红书分享技术实践，技术受众达 **100 万+**；面向 **300+ 位同事**及多场技术峰会开展 Agent 专题分享。
 
